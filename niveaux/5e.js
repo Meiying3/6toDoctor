@@ -119,7 +119,7 @@
     {
      "id": "5e-m2",
      "t": "2. Multiples, diviseurs et nombres premiers",
-     "cours": "<ul><li><strong>Multiple et diviseur :</strong> 42 = 6 × 7. Donc 42 est un multiple de 6 et de 7, et 6 et 7 sont des diviseurs de 42.</li><li><strong>Trouver tous les diviseurs :</strong> chercher les produits égaux au nombre, dans l'ordre. Pour 18 : 1 × 18, 2 × 9, 3 × 6. Les diviseurs sont 1, 2, 3, 6, 9 et 18.</li><li><strong>Critères :</strong> par 2 (dernier chiffre pair), par 5 (dernier chiffre 0 ou 5), par 10 (dernier chiffre 0), par 3 (somme des chiffres multiple de 3), par 9 (somme des chiffres multiple de 9).</li><li><strong>Nombre premier :</strong> nombre qui a exactement deux diviseurs, 1 et lui-même.</li><li><strong>Premiers jusqu'à 30 :</strong> 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</li><li><strong>Décomposer :</strong> écrire un nombre comme produit de nombres premiers. Exemple : 60 = 2 × 2 × 3 × 5.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7.</p><p class=\"piege\"><strong>Piège :</strong> 1 n'est pas premier, car il n'a qu'un seul diviseur. 2 est le seul nombre premier pair.</p>",
+     "cours": "<ul><li><strong>Multiple et diviseur :</strong> 42 = 6 × 7. Donc 42 est un multiple de 6 et de 7, et 6 et 7 sont des diviseurs de 42.</li><li><strong>Trouver tous les diviseurs :</strong> on cherche les produits égaux au nombre, dans l'ordre. Pour 18 : 1 × 18, 2 × 9, 3 × 6. Les diviseurs sont 1, 2, 3, 6, 9 et 18.</li><li><strong>Critères :</strong> par 2 (dernier chiffre pair), par 5 (dernier chiffre 0 ou 5), par 10 (dernier chiffre 0), par 3 (somme des chiffres multiple de 3), par 9 (somme des chiffres multiple de 9).</li><li><strong>Nombre premier :</strong> nombre qui a exactement deux diviseurs, 1 et lui-même.</li><li><strong>Premiers jusqu'à 30 :</strong> 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</li><li><strong>Décomposer :</strong> on écrit un nombre comme produit de nombres premiers. Exemple : 60 = 2 × 2 × 3 × 5.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7.</p><p class=\"piege\"><strong>Piège :</strong> 1 n'est pas premier, car il n'a qu'un seul diviseur. 2 est le seul nombre premier pair.</p>",
      "pre": "",
      "ex": [
       {
@@ -231,25 +231,25 @@
        "c": "84 = 2 × 2 × 3 × 7 et 60 = 2 × 2 × 3 × 5. Il reste <span class=\"fr\"><span class=\"n\">7</span><span class=\"d\">5</span></span>."
       },
       {
-       "q": "<p>Répartir 36 billes rouges et 48 billes bleues en sachets identiques, sans reste. Quel est le plus grand nombre de sachets possible ? Donner le contenu d'un sachet.</p>",
+       "q": "<p>Répartir 36 vis et 48 chevilles en lots identiques, sans reste. Quel est le plus grand nombre de lots possible ? Donner le contenu d'un lot.</p>",
        "r": [
         {
-         "l": "Nombre de sachets",
+         "l": "Nombre de lots",
          "t": "nombre",
          "v": 12
         },
         {
-         "l": "Billes rouges par sachet",
+         "l": "Vis par lot",
          "t": "nombre",
          "v": 3
         },
         {
-         "l": "Billes bleues par sachet",
+         "l": "Chevilles par lot",
          "t": "nombre",
          "v": 4
         }
        ],
-       "c": "12 est le plus grand diviseur commun. 12 sachets de 3 billes rouges et 4 billes bleues."
+       "c": "12 est le plus grand diviseur commun. 12 lots de 3 vis et 4 chevilles."
       }
      ]
     },
@@ -421,7 +421,7 @@
     {
      "id": "5e-m4",
      "t": "4. Additionner et soustraire des relatifs",
-     "cours": "<ul><li><strong>Même signe :</strong> additionner les distances à zéro et garder le signe. (−3) + (−5) = −8.</li><li><strong>Signes contraires :</strong> soustraire les distances à zéro et prendre le signe de la plus grande. (−7) + 4 = −3.</li><li><strong>Soustraire :</strong> soustraire un nombre revient à ajouter son opposé. 5 − (−2) = 5 + 2 = 7.</li><li><strong>Écriture simplifiée :</strong> (−4) + (+6) + (−3) s'écrit −4 + 6 − 3.</li><li><strong>Longue somme :</strong> regrouper les positifs d'un côté, les négatifs de l'autre.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> −4 + 9 − 6 + 2 = (9 + 2) − (4 + 6) = 11 − 10 = 1.</p><p class=\"piege\"><strong>Piège :</strong> deux signes − qui se suivent donnent une addition. −3 − (−8) = −3 + 8 = 5.</p>",
+     "cours": "<ul><li><strong>Même signe :</strong> on additionne les distances à zéro et on garde le signe. (−3) + (−5) = −8.</li><li><strong>Signes contraires :</strong> on soustrait les distances à zéro et on prend le signe de la plus grande. (−7) + 4 = −3.</li><li><strong>Soustraire :</strong> soustraire un nombre revient à ajouter son opposé. 5 − (−2) = 5 + 2 = 7.</li><li><strong>Écriture simplifiée :</strong> (−4) + (+6) + (−3) s'écrit −4 + 6 − 3.</li><li><strong>Longue somme :</strong> on regroupe les positifs d'un côté, les négatifs de l'autre.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> −4 + 9 − 6 + 2 = (9 + 2) − (4 + 6) = 11 − 10 = 1.</p><p class=\"piege\"><strong>Piège :</strong> deux signes − qui se suivent donnent une addition. −3 − (−8) = −3 + 8 = 5.</p>",
      "pre": "",
      "ex": [
       {
@@ -522,7 +522,7 @@
     {
      "id": "5e-m5",
      "t": "5. Fractions : comparer, additionner et soustraire",
-     "cours": "<ul><li><strong>Fractions égales :</strong> multiplier ou diviser le numérateur et le dénominateur par un même nombre non nul. <span class=\"fr\"><span class=\"n\">6</span><span class=\"d\">8</span></span> = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span>.</li><li><strong>Même dénominateur :</strong> écrire les fractions avec un multiple commun aux deux dénominateurs.</li><li><strong>Comparer :</strong> mettre au même dénominateur, puis comparer les numérateurs.</li><li><strong>Additionner ou soustraire :</strong> mettre au même dénominateur, puis calculer avec les numérateurs. Le dénominateur ne change pas.</li><li><strong>Simplifier</strong> le résultat quand c'est possible.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span> + <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span> : le nombre 12 est un multiple de 4 et de 6. <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"fr\"><span class=\"n\">9</span><span class=\"d\">12</span></span> et <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span> = <span class=\"fr\"><span class=\"n\">10</span><span class=\"d\">12</span></span>. La somme est <span class=\"fr\"><span class=\"n\">19</span><span class=\"d\">12</span></span>.</p><p class=\"piege\"><strong>Piège :</strong> <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> + <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">3</span></span> = <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, et non <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\">5</span></span>.</p>",
+     "cours": "<ul><li><strong>Fractions égales :</strong> on multiplie ou on divise le numérateur et le dénominateur par un même nombre non nul. <span class=\"fr\"><span class=\"n\">6</span><span class=\"d\">8</span></span> = <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span>.</li><li><strong>Même dénominateur :</strong> on écrit les fractions avec un multiple commun aux deux dénominateurs.</li><li><strong>Comparer :</strong> on met au même dénominateur, puis on compare les numérateurs.</li><li><strong>Additionner ou soustraire :</strong> on met au même dénominateur, puis on calcule avec les numérateurs. Le dénominateur ne change pas.</li><li><strong>Simplifier</strong> le résultat quand c'est possible.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span> + <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span> : le nombre 12 est un multiple de 4 et de 6. <span class=\"fr\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"fr\"><span class=\"n\">9</span><span class=\"d\">12</span></span> et <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span> = <span class=\"fr\"><span class=\"n\">10</span><span class=\"d\">12</span></span>. La somme est <span class=\"fr\"><span class=\"n\">19</span><span class=\"d\">12</span></span>.</p><p class=\"piege\"><strong>Piège :</strong> <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">2</span></span> + <span class=\"fr\"><span class=\"n\">1</span><span class=\"d\">3</span></span> = <span class=\"fr\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, et non <span class=\"fr\"><span class=\"n\">2</span><span class=\"d\">5</span></span>.</p>",
      "pre": "",
      "ex": [
       {
@@ -629,7 +629,7 @@
     {
      "id": "5e-m6",
      "t": "6. Calcul littéral",
-     "cours": "<p>Une expression littérale contient des lettres qui représentent des nombres.</p><ul><li><strong>Notations :</strong> 3 × a s'écrit 3a. a × b s'écrit ab. a × a s'écrit a².</li><li><strong>Substituer :</strong> remplacer la lettre par une valeur. Pour x = 4, 3x + 2 = 3 × 4 + 2 = 14.</li><li><strong>Distributivité :</strong> k × (a + b) = k × a + k × b et k × (a − b) = k × a − k × b.</li><li><strong>Développer :</strong> passer du produit à la somme. 5(x + 3) = 5x + 15.</li><li><strong>Factoriser :</strong> passer de la somme au produit. 4x + 12 = 4(x + 3).</li><li><strong>Réduire :</strong> regrouper les termes semblables. 7x + 2x = 9x.</li><li><strong>Prouver qu'une égalité est fausse en général :</strong> un seul contre-exemple suffit.</li></ul><h4>Équations simples</h4><ul><li>x + 5 = 12 : retrancher 5 des deux côtés. x = 7.</li><li>4x = 20 : diviser par 4 des deux côtés. x = 5.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 12 × 99 = 12 × (100 − 1) = 1200 − 12 = 1188.</p><p class=\"piege\"><strong>Piège :</strong> 3x + 2 ne se réduit pas en 5x. Les termes ne sont pas semblables.</p>",
+     "cours": "<p>Une expression littérale contient des lettres qui représentent des nombres.</p><ul><li><strong>Notations :</strong> 3 × a s'écrit 3a. a × b s'écrit ab. a × a s'écrit a².</li><li><strong>Substituer :</strong> on remplace la lettre par une valeur. Pour x = 4, 3x + 2 = 3 × 4 + 2 = 14.</li><li><strong>Distributivité :</strong> k × (a + b) = k × a + k × b et k × (a − b) = k × a − k × b.</li><li><strong>Développer :</strong> on passe du produit à la somme. 5(x + 3) = 5x + 15.</li><li><strong>Factoriser :</strong> on passe de la somme au produit. 4x + 12 = 4(x + 3).</li><li><strong>Réduire :</strong> on regroupe les termes semblables. 7x + 2x = 9x.</li><li><strong>Prouver qu'une égalité est fausse en général :</strong> un seul contre-exemple suffit.</li></ul><h4>Équations simples</h4><ul><li>x + 5 = 12 : on retranche 5 des deux côtés. x = 7.</li><li>4x = 20 : on divise par 4 des deux côtés. x = 5.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 12 × 99 = 12 × (100 − 1) = 1200 − 12 = 1188.</p><p class=\"piege\"><strong>Piège :</strong> 3x + 2 ne se réduit pas en 5x. Les termes ne sont pas semblables.</p>",
      "pre": "",
      "ex": [
       {
@@ -750,7 +750,7 @@
     {
      "id": "5e-m7",
      "t": "7. Proportionnalité, ratios et pourcentages",
-     "cours": "<p>Deux grandeurs sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre, le <strong>coefficient de proportionnalité</strong>.</p><ul><li><strong>Calculer une valeur manquante :</strong> passer par l'unité, utiliser le coefficient ou combiner les colonnes.</li><li><strong>Formule :</strong> à 3 € le kilo, le prix p en fonction de la masse m s'écrit p = 3m.</li><li><strong>Pourcentage :</strong> 15 % de 80, c'est <span class=\"fr\"><span class=\"n\">15</span><span class=\"d\">100</span></span> × 80 = 12.</li><li><strong>Échelle :</strong> à l'échelle 1/1000, 1 cm sur le plan représente 1000 cm, soit 10 m.</li><li><strong>Ratio :</strong> deux nombres sont dans le ratio 2 : 3 quand le premier vaut 2 parts et le second 3 parts égales.</li></ul><div class=\"defile\"><table><thead><tr><th>Masse (kg)</th><th>2</th><th>5</th><th>8</th></tr></thead><tbody><tr><td>Prix (€)</td><td>6</td><td>15</td><td>24</td></tr></tbody></table></div><p>Ce tableau est de proportionnalité : 6 ÷ 2 = 15 ÷ 5 = 24 ÷ 8 = 3.</p><p class=\"exemple\"><strong>Exemple.</strong> Partager 40 € dans le ratio 2 : 3. Il y a 5 parts de 8 €. Les montants sont 16 € et 24 €.</p><p class=\"piege\"><strong>Piège :</strong> la taille d'une personne n'est pas proportionnelle à son âge. Vérifier la situation avant de calculer.</p>",
+     "cours": "<p>Deux grandeurs sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre, le <strong>coefficient de proportionnalité</strong>.</p><ul><li><strong>Calculer une valeur manquante :</strong> on passe par l'unité, on utilise le coefficient ou on combine les colonnes.</li><li><strong>Formule :</strong> à 3 € le kilo, le prix p en fonction de la masse m s'écrit p = 3m.</li><li><strong>Pourcentage :</strong> 15 % de 80, c'est <span class=\"fr\"><span class=\"n\">15</span><span class=\"d\">100</span></span> × 80 = 12.</li><li><strong>Échelle :</strong> à l'échelle 1/1000, 1 cm sur le plan représente 1000 cm, soit 10 m.</li><li><strong>Ratio :</strong> deux nombres sont dans le ratio 2 : 3 quand le premier vaut 2 parts et le second 3 parts égales.</li></ul><div class=\"defile\"><table><thead><tr><th>Masse (kg)</th><th>2</th><th>5</th><th>8</th></tr></thead><tbody><tr><td>Prix (€)</td><td>6</td><td>15</td><td>24</td></tr></tbody></table></div><p>Ce tableau est de proportionnalité : 6 ÷ 2 = 15 ÷ 5 = 24 ÷ 8 = 3.</p><p class=\"exemple\"><strong>Exemple.</strong> Partager 40 € dans le ratio 2 : 3. Il y a 5 parts de 8 €. Les montants sont 16 € et 24 €.</p><p class=\"piege\"><strong>Piège :</strong> la taille d'une personne n'est pas proportionnelle à son âge. On vérifie la situation avant de calculer.</p>",
      "pre": "",
      "ex": [
       {
@@ -772,7 +772,7 @@
        "c": "12 ÷ 3 = 4, 20 ÷ 5 = 4, mais 35 ÷ 9 ≈ 3,9. Non."
       },
       {
-       "q": "<p>4 stylos coûtent 5 €. Combien coûtent 14 stylos au même tarif ?</p>",
+       "q": "<p>4 piles coûtent 5 €. Combien coûtent 14 piles au même tarif ?</p>",
        "r": [
         {
          "t": "nombre",
@@ -780,7 +780,7 @@
          "u": "€"
         }
        ],
-       "c": "Un stylo coûte 1,25 €. 14 × 1,25 = 17,50 €."
+       "c": "Une pile coûte 1,25 €. 14 × 1,25 = 17,50 €."
       },
       {
        "q": "<p>Calculer 35 % de 260.</p>",
@@ -804,7 +804,7 @@
        "c": "Réduction : 0,15 × 60 = 9 €. Nouveau prix : 51 €."
       },
       {
-       "q": "<p>Dans une classe de 25 élèves, 9 pratiquent un instrument. Quel pourcentage cela représente-t-il ?</p>",
+       "q": "<p>Dans une entreprise de 25 salariés, 9 télétravaillent. Quel pourcentage cela représente-t-il ?</p>",
        "r": [
         {
          "t": "nombre",
@@ -949,7 +949,7 @@
          "t": "libre"
         }
        ],
-       "c": "Tracer la demi-droite [AO), puis reporter la distance OA de l'autre côté de O. Faire de même pour B et C. Les deux triangles sont superposables par demi-tour.",
+       "c": "On trace la demi-droite [AO), puis on reporte la distance OA de l'autre côté de O. On fait de même pour B et C. Les deux triangles sont superposables par demi-tour.",
        "d": 1
       },
       {
@@ -1023,7 +1023,7 @@
     {
      "id": "5e-m9",
      "t": "9. Triangles",
-     "cours": "<ul><li><strong>Somme des angles :</strong> dans un triangle, elle vaut toujours 180°.</li><li><strong>Inégalité triangulaire :</strong> la longueur d'un côté est inférieure à la somme des deux autres. Pour vérifier qu'un triangle existe, comparer le plus grand côté à la somme des deux autres.</li><li><strong>Cas particuliers :</strong> un triangle équilatéral a trois angles de 60°. Un triangle isocèle a deux angles égaux à la base.</li></ul><h4>Droites remarquables</h4><ul><li><strong>Médiatrice d'un côté :</strong> perpendiculaire à ce côté en son milieu. Les trois médiatrices se coupent au centre du cercle circonscrit, qui passe par les trois sommets.</li><li><strong>Hauteur :</strong> droite passant par un sommet et perpendiculaire au côté opposé.</li><li><strong>Médiane :</strong> droite passant par un sommet et par le milieu du côté opposé.</li></ul><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 152\" width=\"280\" height=\"152\" role=\"img\" aria-label=\"Triangle ABC avec la hauteur issue de A\"><g font-family=\"Inter\" font-size=\"12\" fill=\"#1d2733\"><polygon points=\"30,130 250,130 110,25\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"130\" stroke=\"#1f5fbf\" stroke-width=\"1.6\"/><path d=\"M110 120H120V130\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"1.4\"/><text x=\"20\" y=\"142\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">B</text><text x=\"260\" y=\"142\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">C</text><text x=\"110\" y=\"17\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">A</text><text x=\"100\" y=\"85\" text-anchor=\"middle\" fill=\"#1f5fbf\" font-size=\"12\" font-weight=\"600\">h</text><text x=\"110\" y=\"145\" text-anchor=\"middle\" fill=\"#1f5fbf\" font-size=\"12\">H</text><text x=\"185\" y=\"146\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">base BC</text></g></svg><p class=\"leg\">Hauteur issue de A</p></div><p class=\"exemple\"><strong>Exemple.</strong> Un triangle a des angles de 48° et 67°. Le troisième mesure 180 − 48 − 67 = 65°.</p><p class=\"piege\"><strong>Piège :</strong> si le plus grand côté est égal à la somme des deux autres, les trois points sont alignés. Le triangle est aplati.</p>",
+     "cours": "<ul><li><strong>Somme des angles :</strong> dans un triangle, elle vaut toujours 180°.</li><li><strong>Inégalité triangulaire :</strong> la longueur d'un côté est inférieure à la somme des deux autres. Pour vérifier qu'un triangle existe, on compare le plus grand côté à la somme des deux autres.</li><li><strong>Cas particuliers :</strong> un triangle équilatéral a trois angles de 60°. Un triangle isocèle a deux angles égaux à la base.</li></ul><h4>Droites remarquables</h4><ul><li><strong>Médiatrice d'un côté :</strong> perpendiculaire à ce côté en son milieu. Les trois médiatrices se coupent au centre du cercle circonscrit, qui passe par les trois sommets.</li><li><strong>Hauteur :</strong> droite passant par un sommet et perpendiculaire au côté opposé.</li><li><strong>Médiane :</strong> droite passant par un sommet et par le milieu du côté opposé.</li></ul><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 152\" width=\"280\" height=\"152\" role=\"img\" aria-label=\"Triangle ABC avec la hauteur issue de A\"><g font-family=\"Inter\" font-size=\"12\" fill=\"#1d2733\"><polygon points=\"30,130 250,130 110,25\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"130\" stroke=\"#1f5fbf\" stroke-width=\"1.6\"/><path d=\"M110 120H120V130\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"1.4\"/><text x=\"20\" y=\"142\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">B</text><text x=\"260\" y=\"142\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">C</text><text x=\"110\" y=\"17\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">A</text><text x=\"100\" y=\"85\" text-anchor=\"middle\" fill=\"#1f5fbf\" font-size=\"12\" font-weight=\"600\">h</text><text x=\"110\" y=\"145\" text-anchor=\"middle\" fill=\"#1f5fbf\" font-size=\"12\">H</text><text x=\"185\" y=\"146\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">base BC</text></g></svg><p class=\"leg\">Hauteur issue de A</p></div><p class=\"exemple\"><strong>Exemple.</strong> Un triangle a des angles de 48° et 67°. Le troisième mesure 180 − 48 − 67 = 65°.</p><p class=\"piege\"><strong>Piège :</strong> si le plus grand côté est égal à la somme des deux autres, les trois points sont alignés. Le triangle est aplati.</p>",
      "pre": "",
      "ex": [
       {
@@ -1129,7 +1129,7 @@
          "t": "libre"
         }
        ],
-       "c": "Tracer le segment de 6 cm, puis deux arcs de rayons 5 cm et 4 cm. La hauteur est perpendiculaire au côté de 6 cm et passe par le sommet opposé. Elle mesure environ 3,3 cm.",
+       "c": "On trace le segment de 6 cm, puis deux arcs de rayons 5 cm et 4 cm. La hauteur est perpendiculaire au côté de 6 cm et passe par le sommet opposé. Elle mesure environ 3,3 cm.",
        "d": 1
       }
      ]
@@ -1232,7 +1232,7 @@
          "t": "libre"
         }
        ],
-       "c": "Tracer deux segments perpendiculaires de 6 cm et 4 cm ayant le même milieu, puis relier les extrémités.",
+       "c": "On trace deux segments perpendiculaires de 6 cm et 4 cm ayant le même milieu, puis on relie les extrémités.",
        "d": 1
       },
       {
@@ -1403,7 +1403,7 @@
        "c": "14 ÷ 40 = 0,35, soit 35 %."
       },
       {
-       "q": "<p>Une série de 5 notes a pour moyenne 13. Quelle est la somme des notes ?</p>",
+       "q": "<p>Une série de 5 mesures a pour moyenne 13. Quelle est la somme des mesures ?</p>",
        "r": [
         {
          "t": "nombre",
@@ -1485,11 +1485,11 @@
     {
      "id": "5e-m13",
      "t": "13. Algorithmique : instructions et boucles",
-     "cours": "<p>Un <strong>algorithme</strong> est une suite d'instructions exécutées dans l'ordre. Scratch permet de les assembler avec des blocs, gratuitement, sur <a href=\"https://scratch.mit.edu\">scratch.mit.edu</a>.</p><ul><li><strong>Instruction :</strong> un ordre simple, comme « avancer de 100 pas » ou « tourner à droite de 90 degrés ».</li><li><strong>Boucle :</strong> « répéter 4 fois » exécute plusieurs fois les instructions placées à l'intérieur.</li><li><strong>Bloc personnalisé :</strong> groupe d'instructions portant un nom, réutilisable. Exemple : un bloc « carré ».</li></ul><p>Tracer un carré de côté 100 :</p><pre>répéter 4 fois\n    avancer de 100\n    tourner à droite de 90 degrés</pre><p class=\"exemple\"><strong>Exemple.</strong> Pour un polygone régulier à n côtés, tourner de 360 ÷ n degrés à chaque sommet. Pour un hexagone : 360 ÷ 6 = 60 degrés.</p><p class=\"piege\"><strong>Piège :</strong> l'angle à programmer est l'angle dont le lutin tourne, pas l'angle intérieur de la figure. Pour un triangle équilatéral, c'est 120 degrés et non 60.</p>",
+     "cours": "<p>Un <strong>algorithme</strong> est une suite d'instructions exécutées dans l'ordre. Ici, les instructions déplacent un curseur qui trace une ligne. Le module <code>turtle</code> de Python permet de les tester : <code>forward(100)</code> avance de 100 et <code>right(90)</code> tourne à droite de 90 degrés.</p><ul><li><strong>Instruction :</strong> un ordre simple, comme « avancer de 100 pas » ou « tourner à droite de 90 degrés ».</li><li><strong>Boucle :</strong> « répéter 4 fois » exécute plusieurs fois les instructions placées à l'intérieur.</li><li><strong>Bloc personnalisé :</strong> groupe d'instructions portant un nom, réutilisable. Exemple : un bloc « carré ».</li></ul><p>Ce programme trace un carré de côté 100 :</p><pre>répéter 4 fois\n    avancer de 100\n    tourner à droite de 90 degrés</pre><p class=\"exemple\"><strong>Exemple.</strong> Pour un polygone régulier à n côtés, on tourne de 360 ÷ n degrés à chaque sommet. Pour un hexagone : 360 ÷ 6 = 60 degrés.</p><p class=\"piege\"><strong>Piège :</strong> l'angle à programmer est l'angle dont le curseur tourne, pas l'angle intérieur de la figure. Pour un triangle équilatéral, c'est 120 degrés et non 60.</p>",
      "pre": "",
      "ex": [
       {
-       "q": "<p>Quelle distance totale parcourt le lutin dans le programme du carré ?</p>",
+       "q": "<p>Quelle distance totale parcourt le curseur dans le programme du carré ?</p>",
        "r": [
         {
          "t": "nombre",
@@ -1565,13 +1565,13 @@
          "t": "libre"
         }
        ],
-       "c": "Répéter 3 fois : carré (de côté 50), avancer de 50. Après le bloc « carré », le lutin est revenu à son point de départ et à son orientation de départ."
+       "c": "Répéter 3 fois : carré (de côté 50), avancer de 50. Après le bloc « carré », le curseur est revenu à son point de départ et à son orientation de départ."
       }
      ]
     },
     {
      "id": "5e-m14",
-     "t": "Contrôle final de maths, sur 20",
+     "t": "Évaluation finale de maths, sur 20",
      "cours": "",
      "pre": "<p>2 points par question. Objectif : 15 sur 20 avant de passer au niveau 4ème.</p>",
      "ex": [
@@ -1717,7 +1717,7 @@
     {
      "id": "5e-p1",
      "t": "1. Corps purs, mélanges et solutions",
-     "cours": "<ul><li><strong>Corps pur :</strong> une seule substance. <strong>Mélange :</strong> plusieurs substances.</li><li><strong>Mélange homogène :</strong> ses constituants ne se distinguent pas à l'œil nu. <strong>Hétérogène :</strong> au moins deux se distinguent.</li><li><strong>Miscibles :</strong> deux liquides qui forment un mélange homogène, comme l'eau et l'alcool. L'eau et l'huile ne sont pas miscibles.</li><li><strong>Dissolution :</strong> le soluté (sel) se dissout dans le solvant (eau). La masse totale est conservée.</li><li><strong>Solubilité :</strong> masse maximale de soluté qui peut se dissoudre dans un litre de solvant, à une température donnée. Au-delà, la solution est <strong>saturée</strong>.</li></ul><h4>Séparer</h4><div class=\"defile\"><table><thead><tr><th>Technique</th><th>Usage</th></tr></thead><tbody><tr><td>Décantation</td><td>Laisser reposer pour séparer un solide ou un liquide non miscible</td></tr><tr><td>Filtration</td><td>Retenir les particules solides</td></tr><tr><td>Évaporation</td><td>Récupérer un solide dissous</td></tr><tr><td>Distillation</td><td>Récupérer le solvant</td></tr></tbody></table></div><p class=\"exemple\"><strong>Exemple.</strong> Dissoudre 15 g de sel dans 200 g d'eau donne 215 g d'eau salée.</p><p class=\"piege\"><strong>Piège :</strong> un liquide limpide n'est pas forcément un corps pur. L'eau minérale contient des sels dissous.</p>",
+     "cours": "<ul><li><strong>Corps pur :</strong> une seule substance. <strong>Mélange :</strong> plusieurs substances.</li><li><strong>Mélange homogène :</strong> ses constituants ne se distinguent pas à l'œil nu. <strong>Hétérogène :</strong> au moins deux se distinguent.</li><li><strong>Miscibles :</strong> deux liquides qui forment un mélange homogène, comme l'eau et l'alcool. L'eau et l'huile ne sont pas miscibles.</li><li><strong>Dissolution :</strong> le soluté (sel) se dissout dans le solvant (eau). La masse totale est conservée.</li><li><strong>Solubilité :</strong> masse maximale de soluté qui peut se dissoudre dans un litre de solvant, à une température donnée. Au-delà, la solution est <strong>saturée</strong>.</li></ul><h4>Séparer</h4><div class=\"defile\"><table><thead><tr><th>Technique</th><th>Usage</th></tr></thead><tbody><tr><td>Décantation</td><td>Elle laisse reposer pour séparer un solide ou un liquide non miscible</td></tr><tr><td>Filtration</td><td>Elle retient les particules solides</td></tr><tr><td>Évaporation</td><td>Elle permet de récupérer un solide dissous</td></tr><tr><td>Distillation</td><td>Elle permet de récupérer le solvant</td></tr></tbody></table></div><p class=\"exemple\"><strong>Exemple.</strong> La dissolution de 15 g de sel dans 200 g d'eau donne 215 g d'eau salée.</p><p class=\"piege\"><strong>Piège :</strong> un liquide limpide n'est pas forcément un corps pur. L'eau minérale contient des sels dissous.</p>",
      "pre": "",
      "ex": [
       {
@@ -1861,7 +1861,7 @@
     {
      "id": "5e-p2",
      "t": "2. États, changements d'état et masse volumique",
-     "cours": "<p>La matière est formée de <strong>particules</strong> trop petites pour être vues.</p><div class=\"defile\"><table><thead><tr><th>État</th><th>Particules</th><th>Forme et volume</th></tr></thead><tbody><tr><td>Solide</td><td>Serrées et liées, presque immobiles</td><td>Forme propre, volume propre</td></tr><tr><td>Liquide</td><td>Proches, mobiles</td><td>Pas de forme propre, volume propre</td></tr><tr><td>Gaz</td><td>Éloignées, très agitées</td><td>Occupe tout l'espace disponible</td></tr></tbody></table></div><ul><li><strong>Changements d'état :</strong> fusion (solide vers liquide), solidification, vaporisation (liquide vers gaz), liquéfaction, sublimation (solide vers gaz).</li><li><strong>Corps pur :</strong> la température reste constante pendant le changement d'état. L'eau fond à 0 °C et bout à 100 °C, à pression normale.</li><li><strong>Masse conservée, volume variable :</strong> l'eau occupe plus de place en gelant.</li><li><strong>Masse volumique :</strong> masse d'un certain volume de matière. Celle de l'eau liquide vaut environ 1 g/mL, soit 1 kg/L. Une substance non miscible moins dense que l'eau flotte.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 1 L d'huile a une masse d'environ 0,92 kg. L'huile flotte sur l'eau.</p><p class=\"piege\"><strong>Piège :</strong> le brouillard et la buée sont formés de gouttelettes liquides. La vapeur d'eau est un gaz invisible.</p><h4>Expérience à la maison</h4><p>Remplir une bouteille en plastique aux trois quarts, marquer le niveau, puis la placer ouverte au congélateur. Comparer le niveau de la glace à la marque.</p><p class=\"piege\"><strong>Sécurité :</strong> ne jamais congeler une bouteille en verre ou totalement pleine. Elle peut éclater.</p>",
+     "cours": "<p>La matière est formée de <strong>particules</strong> trop petites pour être vues.</p><div class=\"defile\"><table><thead><tr><th>État</th><th>Particules</th><th>Forme et volume</th></tr></thead><tbody><tr><td>Solide</td><td>Serrées et liées, presque immobiles</td><td>Forme propre, volume propre</td></tr><tr><td>Liquide</td><td>Proches, mobiles</td><td>Pas de forme propre, volume propre</td></tr><tr><td>Gaz</td><td>Éloignées, très agitées</td><td>Occupe tout l'espace disponible</td></tr></tbody></table></div><ul><li><strong>Changements d'état :</strong> fusion (solide vers liquide), solidification, vaporisation (liquide vers gaz), liquéfaction, sublimation (solide vers gaz).</li><li><strong>Corps pur :</strong> la température reste constante pendant le changement d'état. L'eau fond à 0 °C et bout à 100 °C, à pression normale.</li><li><strong>Masse conservée, volume variable :</strong> l'eau occupe plus de place en gelant.</li><li><strong>Masse volumique :</strong> masse d'un certain volume de matière. Celle de l'eau liquide vaut environ 1 g/mL, soit 1 kg/L. Une substance non miscible moins dense que l'eau flotte.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> 1 L d'huile a une masse d'environ 0,92 kg. L'huile flotte sur l'eau.</p><p class=\"piege\"><strong>Piège :</strong> le brouillard et la buée sont formés de gouttelettes liquides. La vapeur d'eau est un gaz invisible.</p><h4>Expérience à la maison</h4><p>On remplit une bouteille en plastique aux trois quarts, on marque le niveau, puis on la place ouverte au congélateur. On compare le niveau de la glace à la marque.</p><p class=\"piege\"><strong>Sécurité :</strong> ne jamais congeler une bouteille en verre ou totalement pleine. Elle peut éclater.</p>",
      "pre": "",
      "ex": [
       {
@@ -2124,7 +2124,7 @@
     {
      "id": "5e-p4",
      "t": "4. Système solaire, mouvement et vitesse",
-     "cours": "<ul><li><strong>Système solaire :</strong> le Soleil, une étoile, et huit planètes. Dans l'ordre : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.</li><li><strong>Unité astronomique (ua) :</strong> distance moyenne Terre-Soleil, environ 150 millions de km.</li><li><strong>Année-lumière :</strong> distance parcourue par la lumière en un an, environ 9 500 milliards de km. C'est une distance, pas une durée.</li><li><strong>Mouvement :</strong> il se décrit par sa trajectoire (rectiligne, circulaire, quelconque) et sa vitesse (constante, croissante, décroissante). Il dépend de l'observateur, donc du <strong>référentiel</strong>.</li></ul><h4>Vitesse</h4><p>v = d ÷ t, d = v × t et t = d ÷ v.</p><ul><li>Distance en km et durée en h : vitesse en km/h.</li><li>Distance en m et durée en s : vitesse en m/s.</li><li>De m/s en km/h : multiplier par 3,6. De km/h en m/s : diviser par 3,6.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Un train parcourt 150 km en 1 h 30, soit 1,5 h. v = 150 ÷ 1,5 = 100 km/h.</p><p class=\"piege\"><strong>Piège :</strong> 1 h 30 vaut 1,5 h et non 1,3 h. Diviser les minutes par 60.</p>",
+     "cours": "<ul><li><strong>Système solaire :</strong> le Soleil, une étoile, et huit planètes. Dans l'ordre : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.</li><li><strong>Unité astronomique (ua) :</strong> distance moyenne Terre-Soleil, environ 150 millions de km.</li><li><strong>Année-lumière :</strong> distance parcourue par la lumière en un an, environ 9 500 milliards de km. C'est une distance, pas une durée.</li><li><strong>Mouvement :</strong> il se décrit par sa trajectoire (rectiligne, circulaire, quelconque) et sa vitesse (constante, croissante, décroissante). Il dépend de l'observateur, donc du <strong>référentiel</strong>.</li></ul><h4>Vitesse</h4><p>v = d ÷ t, d = v × t et t = d ÷ v.</p><ul><li>Distance en km et durée en h : vitesse en km/h.</li><li>Distance en m et durée en s : vitesse en m/s.</li><li>De m/s en km/h : on multiplie par 3,6. De km/h en m/s : on divise par 3,6.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Un train parcourt 150 km en 1 h 30, soit 1,5 h. v = 150 ÷ 1,5 = 100 km/h.</p><p class=\"piege\"><strong>Piège :</strong> 1 h 30 vaut 1,5 h et non 1,3 h. On divise les minutes par 60.</p>",
      "pre": "",
      "ex": [
       {
@@ -2234,7 +2234,7 @@
     {
      "id": "5e-p5",
      "t": "5. Actions mécaniques et énergie",
-     "cours": "<ul><li><strong>Action mécanique :</strong> elle est exercée par un objet sur un autre. Elle peut mettre en mouvement, modifier un mouvement ou déformer.</li><li><strong>Action de contact :</strong> main qui pousse, vent sur une voile, sol sous un livre.</li><li><strong>Action à distance :</strong> attraction de la Terre, aimant sur le fer.</li><li><strong>Diagramme objet-interactions :</strong> placer l'objet étudié au centre et relier tous les objets qui agissent sur lui.</li></ul><h4>Énergie</h4><ul><li><strong>Formes :</strong> cinétique (mouvement), potentielle (position, hauteur), thermique, électrique, chimique, lumineuse, nucléaire.</li><li><strong>Conversion :</strong> un appareil transforme une forme d'énergie en une autre. Une lampe convertit l'énergie électrique en énergie lumineuse et thermique.</li><li><strong>Bilan :</strong> énergie reçue = énergie utile + énergie dissipée, si rien n'est stocké.</li><li><strong>Puissance :</strong> E = P × t. Avec P en watts et t en heures, E est en wattheures (Wh). Avec t en secondes, E est en joules (J).</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Un four de 2000 W fonctionne 1,5 h. E = 2000 × 1,5 = 3000 Wh = 3 kWh.</p><p class=\"piege\"><strong>Piège :</strong> le watt mesure une puissance, le wattheure une énergie. Un appareil puissant utilisé brièvement peut consommer moins qu'un petit appareil toujours allumé.</p>",
+     "cours": "<ul><li><strong>Action mécanique :</strong> elle est exercée par un objet sur un autre. Elle peut mettre en mouvement, modifier un mouvement ou déformer.</li><li><strong>Action de contact :</strong> main qui pousse, vent sur une voile, sol sous un livre.</li><li><strong>Action à distance :</strong> attraction de la Terre, aimant sur le fer.</li><li><strong>Diagramme objet-interactions :</strong> on place l'objet étudié au centre et on relie tous les objets qui agissent sur lui.</li></ul><h4>Énergie</h4><ul><li><strong>Formes :</strong> cinétique (mouvement), potentielle (position, hauteur), thermique, électrique, chimique, lumineuse, nucléaire.</li><li><strong>Conversion :</strong> un appareil transforme une forme d'énergie en une autre. Une lampe convertit l'énergie électrique en énergie lumineuse et thermique.</li><li><strong>Bilan :</strong> énergie reçue = énergie utile + énergie dissipée, si rien n'est stocké.</li><li><strong>Puissance :</strong> E = P × t. Avec P en watts et t en heures, E est en wattheures (Wh). Avec t en secondes, E est en joules (J).</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Un four de 2000 W fonctionne 1,5 h. E = 2000 × 1,5 = 3000 Wh = 3 kWh.</p><p class=\"piege\"><strong>Piège :</strong> le watt mesure une puissance, le wattheure une énergie. Un appareil puissant utilisé brièvement peut consommer moins qu'un petit appareil toujours allumé.</p>",
      "pre": "",
      "ex": [
       {
@@ -2369,7 +2369,7 @@
     {
      "id": "5e-p6",
      "t": "6. Circuits en série et en dérivation",
-     "cours": "<ul><li><strong>Circuit en série :</strong> les composants se suivent dans une seule boucle. Si une lampe est dévissée, tout s'arrête.</li><li><strong>Circuit en dérivation :</strong> les composants sont sur des branches différentes, entre deux nœuds. Si une lampe est dévissée, les autres continuent de briller.</li></ul><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" width=\"420\" height=\"185\" role=\"img\" aria-label=\"Circuit en dérivation avec deux lampes\"><g font-family=\"Inter\" font-size=\"12\" fill=\"#1d2733\"><path d=\"M60 25H360V165H60ZM60 95H360\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><rect x=\"205\" y=\"22\" width=\"10\" height=\"6\" fill=\"#fff\"/><line x1=\"205\" y1=\"11\" x2=\"205\" y2=\"39\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><line x1=\"215\" y1=\"17\" x2=\"215\" y2=\"33\" stroke=\"#1d2733\" stroke-width=\"3.5\"/><text x=\"195\" y=\"19\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">+</text><text x=\"226\" y=\"19\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">−</text><circle cx=\"210\" cy=\"95\" r=\"14\" fill=\"#fff\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><path d=\"M200 85L220 105M220 85L200 105\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><circle cx=\"210\" cy=\"165\" r=\"14\" fill=\"#fff\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><path d=\"M200 155L220 175M220 155L200 175\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><text x=\"210\" y=\"76\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">L1</text><text x=\"210\" y=\"146\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">L2</text><circle cx=\"60\" cy=\"95\" r=\"2.6\" fill=\"#1d2733\"/><circle cx=\"360\" cy=\"95\" r=\"2.6\" fill=\"#1d2733\"/></g></svg><p class=\"leg\">Deux lampes en dérivation</p></div><ul><li><strong>Sens du courant :</strong> du pôle + vers le pôle − à l'extérieur de la pile.</li><li><strong>Installation domestique :</strong> les appareils sont branchés en dérivation.</li><li><strong>Conducteurs et isolants :</strong> les métaux conduisent, le plastique et le verre isolent. Le corps humain et l'eau du robinet conduisent.</li><li><strong>Court-circuit :</strong> les deux bornes du générateur sont reliées directement par un fil. L'échauffement peut provoquer un incendie.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Dans une guirlande en série, une lampe grillée éteint tout. En dérivation, seule cette lampe s'éteint.</p><p class=\"piege\"><strong>Sécurité :</strong> réaliser des expériences uniquement avec des piles rondes ou plates de faible tension, jamais sur une prise du secteur.</p>",
+     "cours": "<ul><li><strong>Circuit en série :</strong> les composants se suivent dans une seule boucle. Si une lampe est dévissée, tout s'arrête.</li><li><strong>Circuit en dérivation :</strong> les composants sont sur des branches différentes, entre deux nœuds. Si une lampe est dévissée, les autres continuent de briller.</li></ul><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" width=\"420\" height=\"185\" role=\"img\" aria-label=\"Circuit en dérivation avec deux lampes\"><g font-family=\"Inter\" font-size=\"12\" fill=\"#1d2733\"><path d=\"M60 25H360V165H60ZM60 95H360\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><rect x=\"205\" y=\"22\" width=\"10\" height=\"6\" fill=\"#fff\"/><line x1=\"205\" y1=\"11\" x2=\"205\" y2=\"39\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><line x1=\"215\" y1=\"17\" x2=\"215\" y2=\"33\" stroke=\"#1d2733\" stroke-width=\"3.5\"/><text x=\"195\" y=\"19\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">+</text><text x=\"226\" y=\"19\" text-anchor=\"middle\" fill=\"#1d2733\" font-size=\"12\">−</text><circle cx=\"210\" cy=\"95\" r=\"14\" fill=\"#fff\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><path d=\"M200 85L220 105M220 85L200 105\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><circle cx=\"210\" cy=\"165\" r=\"14\" fill=\"#fff\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><path d=\"M200 155L220 175M220 155L200 175\" fill=\"none\" stroke=\"#1d2733\" stroke-width=\"1.4\"/><text x=\"210\" y=\"76\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">L1</text><text x=\"210\" y=\"146\" text-anchor=\"middle\" fill=\"#66717f\" font-size=\"12\">L2</text><circle cx=\"60\" cy=\"95\" r=\"2.6\" fill=\"#1d2733\"/><circle cx=\"360\" cy=\"95\" r=\"2.6\" fill=\"#1d2733\"/></g></svg><p class=\"leg\">Deux lampes en dérivation</p></div><ul><li><strong>Sens du courant :</strong> du pôle + vers le pôle − à l'extérieur de la pile.</li><li><strong>Installation domestique :</strong> les appareils sont branchés en dérivation.</li><li><strong>Conducteurs et isolants :</strong> les métaux conduisent, le plastique et le verre isolent. Le corps humain et l'eau du robinet conduisent.</li><li><strong>Court-circuit :</strong> les deux bornes du générateur sont reliées directement par un fil. L'échauffement peut provoquer un incendie.</li></ul><p class=\"exemple\"><strong>Exemple.</strong> Dans une guirlande en série, une lampe grillée éteint tout. En dérivation, seule cette lampe s'éteint.</p><p class=\"piege\"><strong>Sécurité :</strong> on réalise des expériences uniquement avec des piles rondes ou plates de faible tension, jamais sur une prise du secteur.</p>",
      "pre": "",
      "ex": [
       {
@@ -2623,7 +2623,7 @@
     },
     {
      "id": "5e-p8",
-     "t": "Contrôle final de physique-chimie, sur 20",
+     "t": "Évaluation finale de physique-chimie, sur 20",
      "cours": "",
      "pre": "<p>2 points par question. Objectif : 15 sur 20 avant de passer au niveau 4ème.</p>",
      "ex": [

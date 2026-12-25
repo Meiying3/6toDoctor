@@ -66,19 +66,19 @@
 
   function nombre(brut, f) {
     const s = sansUnite(brut, f.u);
-    if (s === null) return forme(f.u ? `Écrire seulement le nombre, l’unité attendue est affichée à côté.` : 'Écrire seulement le nombre.');
+    if (s === null) return forme(f.u ? `Seul le nombre est attendu, l’unité est affichée à côté.` : 'Seul le nombre est attendu.');
     const n = lisNombre(s);
-    if (!n) return forme('Écrire un seul nombre, par exemple 12,5 ou 3/4.');
+    if (!n) return forme('Un seul nombre est attendu, par exemple 12,5 ou 3/4.');
     if (f.sci) {
       const juste = n.type === 'sci' && n.e === f.e && proche(n.a, f.a, f.tol);
       if (juste) return ok;
-      return proche(n.v, f.a * 10 ** f.e, (f.tol || 1e-9) * 10 ** f.e) ? forme('La valeur est bonne. L’écrire en notation scientifique, par exemple 6,2 × 10^5.') : ko;
+      return proche(n.v, f.a * 10 ** f.e, (f.tol || 1e-9) * 10 ** f.e) ? forme('La valeur est bonne. La notation scientifique est attendue, par exemple 6,2 × 10^5.') : ko;
     }
     if (!proche(n.v, f.v, f.tol)) {
       const infini = !f.tol && !Number.isInteger(+(f.v * 1e6).toFixed(6));
-      return infini && n.type === 'decimal' && Math.abs(n.v - f.v) < 0.006 ? forme('La valeur est arrondie. Donner la valeur exacte avec une fraction.') : ko;
+      return infini && n.type === 'decimal' && Math.abs(n.v - f.v) < 0.006 ? forme('La valeur est arrondie. La valeur exacte est attendue, avec une fraction.') : ko;
     }
-    if (f.dec && n.type === 'fraction') return forme('La valeur est bonne. L’écrire en nombre décimal.');
+    if (f.dec && n.type === 'fraction') return forme('La valeur est bonne. Un nombre décimal est attendu.');
     if (f.irr && n.type === 'fraction' && (pgcd(n.n, n.d) !== 1 || n.d === 1)) return forme('La valeur est bonne, mais la fraction se simplifie encore.');
     return ok;
   }
@@ -88,7 +88,7 @@
     if (f.v.every(Number.isInteger)) brut = brut.replace(/,/g, ' ');
     const s = propre(brut).replace(/^\{|\}$/g, '');
     const parts = s.split(/\s*(?:[;<>&]|,|\bet\b|\bou\b|\bpuis\b)\s*|\s+/).filter(Boolean).map(lisNombre);
-    if (parts.some(p => !p)) return forme('Écrire les nombres séparés par un espace ou par un point-virgule.');
+    if (parts.some(p => !p)) return forme('Les nombres se séparent par un espace ou par un point-virgule.');
     const a = parts.map(p => p.v), b = f.v.slice();
     if (!f.ordre) { a.sort((x, y) => x - y); b.sort((x, y) => x - y); }
     return a.length === b.length && a.every((x, i) => proche(x, b[i])) ? ok : ko;
